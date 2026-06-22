@@ -26,7 +26,6 @@ A Machine Learning based Spam Email and SMS Classifier built using Python, Sciki
 Spam-Classifier/
 ├── app.py
 ├── spam.csv
-├── requirements.txt
 └── README.md
 
 📊 Machine Learning Pipeline
