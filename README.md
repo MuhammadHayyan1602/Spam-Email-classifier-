@@ -58,7 +58,7 @@ spam,Claim your reward now
 ▶️ Installation
 1. Clone Repository
 ```bash
-git clone https://github.com/yourusername/spam-classifier.git
+git clone https://github.com/MuhammadHayyan1602/spam-classifier.git
 cd spam-classifier
 ```
 
